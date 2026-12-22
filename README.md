@@ -1,92 +1,54 @@
-<a href="https://github.com/leozinr01">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=36&duration=3000&pause=1500&color=E6EDF3&vCenter=true&width=640&height=60&lines=Leonardo+Ribeiro;Backend+Software+Developer;Java+%26+Spring+Boot" alt="Leonardo Ribeiro" />
-</a>
+<h1 align="center">Hi, I'm Leonardo Ribeiro 👋</h1>
+<h3 align="center">Full Stack Software Engineer · AI-Native Development</h3>
 
-Reach me at: [devleonardoo@outlook.com](mailto:devleonardoo@outlook.com)
-
-`Backend Software Developer` . `2+ Years of Experience` · `member @aceleradev`
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:30363d,100:0d1117&height=2&section=header" width="100%" />
-
-### About me
-
-Backend developer focused on **Java, Spring Boot and backend architecture**. I build reliable, secure and maintainable applications, following software engineering best practices from design to implementation.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>APIs & Services</b><br>
-      <sub>REST APIs and backend services with Java and Spring Boot, using Spring Data JPA, Spring Security, JWT and relational databases.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <b>Architecture</b><br>
-      <sub>Clean Architecture, SOLID and Clean Code to keep systems maintainable and easy to evolve.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <b>Data</b><br>
-      <sub>PostgreSQL, MySQL, JPA/Hibernate and Flyway for persistence, data modeling and schema migrations.</sub>
-    </td>
-    <td valign="top">
-      <b>Security</b><br>
-      <sub>Authentication and authorization with Spring Security, JWT, RBAC and object-level access control.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <b>Testing</b><br>
-      <sub>Automated tests as part of development, with JUnit, Mockito and Testcontainers.</sub>
-    </td>
-    <td valign="top">
-      <b>Exploring</b><br>
-      <sub>Event-driven architecture, Apache Kafka, distributed systems and AI integration with Java.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <b>Also work with</b><br>
-      <sub>React and TypeScript, Node.js and Supabase for database and authentication.</sub>
-    </td>
-  </tr>
-</table>
-
-### Tech stack
-
-<img src="https://skillicons.dev/icons?i=java,spring,ts,react,nodejs,postgres,mysql,supabase,git,github,aws&perline=11" alt="Tech stack" />
-
-### Featured projects
-
-<a href="https://github.com/leozinr01/gastei-tudo">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=leozinr01&repo=gastei-tudo&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=E6EDF3&icon_color=C9D1D9" alt="Gastei Tudo" />
-</a>
-<a href="https://github.com/leozinr01/gitcalendar">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=leozinr01&repo=gitcalendar&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=E6EDF3&icon_color=C9D1D9" alt="GitCalendar" />
-</a>
-
-<sub><b>Gastei Tudo</b> — Personal finance app with transactions, recurring entries, category limits, charts and savings goals. <a href="https://gastei-tudo.vercel.app/">Live demo →</a></sub><br>
-<sub><b>GitCalendar</b> — Show your GitHub contributions on your mobile screen.</sub>
-
-### Certifications
-
-<a href="https://www.credly.com/badges/949e3814-38f5-423e-80ea-2dbc5ee03904" target="_blank">
-  <img height="100" width="100" alt="AWS Certified Cloud Practitioner" src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png"/>
-</a>
-
-### GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=leozinr01&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=E6EDF3&icon_color=C9D1D9" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=leozinr01&theme=tokyonight&hide_border=true&background=0d1117&ring=C9D1D9&fire=C9D1D9&currStreakLabel=C9D1D9" alt="GitHub streak" />
+<p align="center">
+  <a href="https://linkedin.com/in/leozinr01"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:devleonardoo@outlook.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/></a>
+  <img src="https://img.shields.io/badge/Rio%20de%20Janeiro,%20BR-📍-informational"/>
 </p>
 
-### Languages
+---
 
-🇧🇷 **Portuguese** — Native  ·  🇪🇸 **Spanish** — Advanced
+🚀 Full Stack Engineer who ships production software end to end — from data models
+and REST APIs to the web and mobile apps people actually use. Strong backend
+foundation (auth, authorization, event-driven services) paired with modern
+front-end / mobile work, plus pragmatic AI (RAG and local LLMs) on real business
+problems. **Open to relocation across Europe.**
 
-### Connect with me
+### 🛠️ Tech Stack
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![React Native](https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
 
-<a href="https://www.linkedin.com/in/leozinr01/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:devleonardoo@outlook.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=microsoftoutlook&logoColor=C9D1D9" alt="Email"></a>
+### 💼 Currently
+**Full Stack Developer @ TAI Project** — React Native + TypeScript app that
+monitors industrial machines in real time: live dashboards (temperature,
+vibration, OEE), automatic threshold alerts, role-based access per company.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:30363d&height=90&section=footer" width="100%" />
+### 📌 Featured Projects
+| Project | Stack | What it does |
+|---|---|---|
+| **[Sistema de Ponto](https://github.com/leozinr01/bater-ponto)** | NestJS · Prisma · PostgreSQL · React | Offline-first time-tracking: JWT + RBAC, overtime/time-bank engine, PDF/CSV reports, CI |
+| **[Gastei Tudo](https://gastei-tudo.vercel.app)** | React · TS · Supabase | Personal finance app in production: recurring transactions, budgets, goals, RLS |
+| **Anazzus Estoque** | Supabase · PostgreSQL | Inventory + POS for a fashion store, secured with Row Level Security |
+
+### 🎓 Education & Certifications
+- **Systems Analysis and Development** (Associate Degree) — Centro Universitário Augusto Motta
+- AWS Academy Graduate — Cloud Foundations · Clean Code with Python (Rocketseat) · AI Tools & Vibe Coding (Rocketseat)
+
+### 🌐 Languages
+Portuguese (Native) · Spanish (Upper-intermediate) · English (Reading)
+
+### 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=leozinr01&show_icons=true&theme=tokyonight" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=leozinr01&layout=compact&theme=tokyonight" height="165"/>
+</p>
