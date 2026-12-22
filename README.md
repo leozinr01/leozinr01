@@ -9,7 +9,7 @@
 
 ---
 
-🚀 Full Stack Engineer who ships production software end to end — from data models
+🚀 Full Stack Engineer who ships production software end to end from data models
 and REST APIs to the web and mobile apps people actually use. Strong backend
 foundation (auth, authorization, event-driven services) paired with modern
 front-end / mobile work, plus pragmatic AI (RAG and local LLMs) on real business
