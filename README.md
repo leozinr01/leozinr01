@@ -9,7 +9,7 @@
 
 ---
 
-🚀 Full Stack Engineer who ships production software end to end from data models
+🚀 Full Stack Engineer who ships production software end to end — from data models
 and REST APIs to the web and mobile apps people actually use. Strong backend
 foundation (auth, authorization, event-driven services) paired with modern
 front-end / mobile work, plus pragmatic AI (RAG and local LLMs) on real business
@@ -47,8 +47,9 @@ vibration, OEE), automatic threshold alerts, role-based access per company.
 ### 🌐 Languages
 Portuguese (Native) · Spanish (Upper-intermediate) · English (Reading)
 
-### 📊 GitHub Stats
+### 📊 GitHub
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=leozinr01&show_icons=true&rank_icon=github&theme=tokyonight&cache_seconds=86400" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=leozinr01&layout=compact&theme=tokyonight&cache_seconds=86400" height="165"/>
+  <img src="https://komarev.com/ghpvc/?username=leozinr01&style=flat&color=blue&label=Profile+views"/>
+  <a href="https://github.com/leozinr01?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View-181717?style=flat&logo=github&logoColor=white"/></a>
+  <img src="https://img.shields.io/github/followers/leozinr01?style=flat&logo=github&label=Followers&color=blue"/>
 </p>
